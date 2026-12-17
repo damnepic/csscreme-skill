@@ -25,7 +25,7 @@ If the client supports remote MCP, connect once and skip the manual fetching ent
 claude mcp add --transport http csscreme https://csscreme.com/mcp
 ```
 
-Free, no account, no API key. Thirteen tools:
+Free, no account, no API key. Fourteen tools:
 
 | Tool | Reach for it when |
 |---|---|
@@ -41,6 +41,7 @@ Free, no account, no API key. Thirteen tools:
 | `decode_site` | Decoding a whole site rather than one page |
 | `verify_design_md` | Checking generated UI against the file it was given |
 | `css_feature` | Deciding whether a modern CSS feature is safe to ship, from Baseline data and who ships it |
+| `get_template_starter` | The user wants a whole page to start from, not only tokens |
 | `get_scene_embed` | The page wants a living 3D nature scene in the brand's colours |
 
 Typical flow is `search_themes` to find a fit, `get_design_md` to read the contract, then
